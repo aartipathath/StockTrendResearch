@@ -1,0 +1,20 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# Raw StockNet dataset
+data/raw/
+
+# Generated intermediate datasets
+data/processed/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
