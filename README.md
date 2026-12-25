@@ -208,8 +208,8 @@ By comparing six classification algorithms across two prediction targets, the re
 
 ## 11. References
 
-Xiao, Y. and Ihnaini, B. (2023). *Stock Trend Prediction Using Sentiment Analysis*. PeerJ Computer Science.
+Xiao, Q. and Ihnaini, B. (2023). *Stock Trend Prediction Using Sentiment Analysis*. PMC PubMed Central.
 
-DOI: https://doi.org/10.7717/peerj-cs.1293
+Link: https://doi.org/10.7717/peerj-cs.1293](https://pmc.ncbi.nlm.nih.gov/articles/PMC10403218/
 
 StockNet Dataset: https://github.com/yumoxu/stocknet-dataset
